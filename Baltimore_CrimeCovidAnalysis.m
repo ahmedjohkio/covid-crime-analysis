@@ -1,5 +1,4 @@
-% Author: Shelby M. Scott
-% Date: 21 May 2020
+
 % Purpose: Analyze the crime dynamics of Baltimore in response to the
 % changes in social dynamics with the COVID pandemic
 
