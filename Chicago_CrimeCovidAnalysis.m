@@ -1,5 +1,4 @@
-% Author: Shelby Scott
-% Date: 9 April 2020
+
 
 % The purpose of this code is to determine whether there is a significant
 % change in the dynamics of crime in Chicago in repsonse to protocols put
