@@ -42,4 +42,4 @@ In each of the files, pressing "Run" will import the data, define the variables,
 To change the time period, change the dataset in the code. To change the crime type studied, change the variable in the code. The time periods can also be shifted in the variable definition portion of the code. Try testing past years against each other in the Chicago dataset or test for similarities between 2020 time periods in the Baltimore and Baton Rouge datasets.
 
 ## Authors
-Shelby M. Scott is the author of this code and responsible for data management. If you have questions, feel free to contact her through shelbymscott.github.io with questions.
+Ahmed Jokhio is the author of this code and responsible for data management. If you have questions, feel free to contact her through shelbymscott.github.io with questions.
